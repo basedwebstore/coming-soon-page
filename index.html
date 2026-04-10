@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coming Soon</title>
+    <meta name="description" content="Project coming soon." />
+    <link rel="icon" type="image/png" href="logo.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <style>
+      :root {
+        --bg: #000000;
+        --brand-soft: #ff8383;
+        --brand-deep: #005899;
+        --text: #f4f4f4;
+        --muted: #b9c2cc;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        width: 100%;
+        min-height: 100%;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: clamp(20px, 4vh, 40px) 14px;
+        background: radial-gradient(circle at 50% 30%, rgba(255, 131, 131, 0.08), transparent 45%),
+          radial-gradient(circle at 50% 75%, rgba(0, 88, 153, 0.2), transparent 50%), var(--bg);
+        color: var(--text);
+        font-family: "Segoe UI", "Trebuchet MS", Verdana, sans-serif;
+        display: grid;
+        place-items: center;
+        overflow-x: hidden;
+      }
+
+      .stage {
+        width: min(920px, 92vw);
+        text-align: center;
+        animation: rise 1s ease-out both;
+      }
+
+      .banner-wrap {
+        margin-bottom: 1.25rem;
+        animation: floaty 5s ease-in-out infinite;
+      }
+
+      .banner {
+        width: min(780px, 90vw);
+        max-width: 100%;
+        height: auto;
+        display: inline-block;
+        filter: drop-shadow(0 12px 32px rgba(0, 88, 153, 0.28)) drop-shadow(0 8px 20px rgba(255, 131, 131, 0.2));
+      }
+
+      .socials {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+        margin: 0.5rem 0 1.5rem;
+      }
+
+      .social {
+        width: 42px;
+        height: 42px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--text);
+        text-decoration: none;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        background: rgba(255, 255, 255, 0.02);
+        transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .social:hover {
+        transform: translateY(-3px);
+        border-color: var(--brand-soft);
+        box-shadow: 0 0 0 1px rgba(255, 131, 131, 0.35), 0 10px 24px rgba(0, 88, 153, 0.35);
+      }
+
+      .social i {
+        font-size: 18px;
+        line-height: 1;
+      }
+
+      .actions {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.9rem;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        min-width: 130px;
+        padding: 0.78rem 1.2rem;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.24);
+        color: var(--text);
+        text-decoration: none;
+        letter-spacing: 0.04em;
+        font-weight: 700;
+        text-transform: uppercase;
+        font-size: 0.83rem;
+        transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+      }
+
+      .btn-demo {
+        background: linear-gradient(135deg, rgba(255, 131, 131, 0.18), rgba(255, 131, 131, 0.05));
+      }
+
+      .btn-docs {
+        background: linear-gradient(135deg, rgba(0, 88, 153, 0.35), rgba(0, 88, 153, 0.1));
+      }
+
+      .btn:hover {
+        transform: translateY(-3px);
+        border-color: rgba(255, 255, 255, 0.5);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4), 0 0 28px rgba(0, 88, 153, 0.25);
+      }
+
+      .tag {
+        margin-top: 1.4rem;
+        color: var(--muted);
+        font-size: 0.86rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(16px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes floaty {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-8px);
+        }
+      }
+
+      @media (max-width: 560px) {
+        body {
+          padding: max(18px, env(safe-area-inset-top)) 12px max(18px, env(safe-area-inset-bottom));
+        }
+
+        .stage {
+          width: min(920px, 96vw);
+        }
+
+        .social {
+          width: 38px;
+          height: 38px;
+        }
+
+        .btn {
+          width: min(280px, 94vw);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="stage" aria-label="Coming soon hero">
+      <div class="banner-wrap">
+        <img class="banner" src="banner.png" alt="Project banner" />
+      </div>
+
+      <nav class="socials" aria-label="Social links">
+        <a class="social" href="https://x.com/basedwebstore" aria-label="X / Twitter" title="X / Twitter">
+          <i class="bi bi-twitter-x" aria-hidden="true"></i>
+        </a>
+        <a class="social" href="https://github.com/basedwebstore" aria-label="GitHub" title="GitHub">
+          <i class="bi bi-github" aria-hidden="true"></i>
+        </a>
+        <a class="social" href="https://www.instagram.com/basedweb.store/" aria-label="Instagram" title="Instagram">
+          <i class="bi bi-instagram" aria-hidden="true"></i>
+        </a>
+      </nav>
+
+      <div class="actions" role="group" aria-label="Project links">
+        <a class="btn btn-demo" href="https://liquidui.basedweb.store" id="demoBtn">Liquid Ui</a>
+        <a class="btn btn-docs" href="mailto:support@basedweb.store" id="docsBtn">Drop us a mail</a>
+      </div>
+
+      <p class="tag">Coming soon</p>
+    </main>
+
+    <script>
+      const demoUrl = "https://liquidui.basedweb.store";
+      const docsUrl = "mailto:support@basedweb.store";
+
+      document.getElementById("demoBtn").setAttribute("href", demoUrl);
+      document.getElementById("docsBtn").setAttribute("href", docsUrl);
+    </script>
+  </body>
+</html>
